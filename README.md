@@ -5,14 +5,13 @@ GA4 y SEMrush**, detecta oportunidades y te dice **qué optimizar primero**.
 Todo corre en tu navegador: los datos nunca salen de la máquina (salvo que
 actives la IA opcional).
 
-Se inspira en la filosofía del [Radar de empleo](../README.md): estático,
-rápido, sin servidores y listo para GitHub Pages.
+Estático, rápido, sin servidores y listo para GitHub Pages.
 
 ---
 
 ## Quickstart
 
-**La forma más rápida (sin instalar nada):** abrí `seo-radar/index.html` con
+**La forma más rápida (sin instalar nada):** abrí `index.html` con
 doble clic. Al estar todo embebido, funciona hasta desde `file://` — y al
 primero abrirlo carga automáticamente los datos de ejemplo para que veas el
 radar andando.
@@ -27,7 +26,7 @@ npx serve .        # Node
 Y si querés que los ejemplos se carguen solos por URL:
 `http://localhost:8000/index.html?demo=1`
 
-Publicación gratis: GitHub Pages (Deploy from branch → main → `/seo-radar`).
+Publicación gratis: GitHub Pages (Deploy from branch → main → `/ (root)`).
 
 ## Qué te devuelve
 
