@@ -5,7 +5,7 @@ GA4 y SEMrush**, detecta oportunidades y te dice **quÃ© optimizar primero**.
 Todo corre en tu navegador: los datos nunca salen de la mÃ¡quina (salvo que
 actives la IA opcional).
 
-Se inspira en la filosofÃ­a del [Radar de empleo](../README.md): estÃ¡tico,
+Se inspira en la filosofÃ­a del [Job Alerts](../README.md): estÃ¡tico,
 rÃ¡pido, sin servidores y listo para GitHub Pages.
 
 ---
@@ -95,7 +95,7 @@ solo un resumen compacto, no las filas completas. La key queda en
 | Archivo | QuÃ© hace |
 |---|---|
 | `index.html` | Estructura de la app |
-| `css/styles.css` | Estilos (misma identidad que Radar de empleo) |
+| `css/styles.css` | Estilos (misma identidad que Job Alerts) |
 | `js/store.js` | Estado, localStorage, normalizaciÃ³n numÃ©rica/URL/keyword |
 | `js/importers.js` | Parseo de CSV + autodetecciÃ³n de plataforma y columnas |
 | `js/analyze.js` | Motor de anÃ¡lisis por reglas + scoring de recomendaciones |
