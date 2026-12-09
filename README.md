@@ -5,7 +5,7 @@ GA4 y SEMrush**, detecta oportunidades y te dice **quÃ© optimizar primero**.
 Todo corre en tu navegador: los datos nunca salen de la mÃ¡quina (salvo que
 actives la IA opcional).
 
-Se inspira en la filosofÃ­a del [Job Alerts](../README.md): estÃ¡tico,
+Se inspira en la filosofÃ­a del [Job Alerts](https://github.com/BabylonMood/job-alerts): estÃ¡tico,
 rÃ¡pido, sin servidores y listo para GitHub Pages.
 
 ---
