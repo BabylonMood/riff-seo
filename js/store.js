@@ -2,8 +2,8 @@
 
 const Store = (function () {
 
-  const DATASETS_KEY = 'seoradar.datasets.v1';
-  const SETTINGS_KEY = 'seoradar.settings.v1';
+  const DATASETS_KEY = 'riffseo.datasets.v1';
+  const SETTINGS_KEY = 'riffseo.settings.v1';
 
   const DATASET_INFO = {
     'gsc.query':  { label: 'GSC · Queries',  hint: 'Export de Search Console (Rendimiento → Queries)' },

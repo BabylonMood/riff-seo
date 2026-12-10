@@ -13,7 +13,7 @@ const Report = (function () {
 
     L.push('# Reporte de SEO orgánico', '');
     L.push('Fecha: ' + today + '  ');
-    L.push('Generado por SEO Radar (análisis por reglas + datos importados).', '', '---', '');
+    L.push('Generado por Riff SEO (análisis por reglas + datos importados).', '', '---', '');
 
     if (contentResult) {
       L.push('## Revisión de contenido', '', `Puntaje **${contentResult.score}/100**.`, '',

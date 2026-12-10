@@ -117,7 +117,7 @@ const App = (function () {
     if (!hasData) {
       return `<div class="empty">
         <p style="font-size:15px;" class="muted">Todavía no hay datos.</p>
-        <p>Subí tus CSVs de Search Console, GA4 o SEMrush (pestaña <b>Datos</b>),<br>o cargá los datos de ejemplo para ver el radar en acción.</p>
+        <p>Subí tus CSVs de Search Console, GA4 o SEMrush (pestaña <b>Datos</b>),<br>o cargá los datos de ejemplo para ver Riff SEO en acción.</p>
         <div class="spacer"></div>
         <button class="btn-primary" data-act="samples-all">Cargar datos de ejemplo</button>
       </div>`;
@@ -369,7 +369,7 @@ const App = (function () {
     return `
       <div class="grid2">
         <div>
-          ${card('Umbrales de análisis', 'Ajustá cuándo se considera una oportunidad. Así el radar refleja tu realidad (volumen, industria, objetivo).',
+          ${card('Umbrales de análisis', 'Ajustá cuándo se considera una oportunidad. Así Riff SEO refleja tu realidad (volumen, industria, objetivo).',
             `<div class="field-row">${numInput('ctrLow', 'CTR mínimo para “snippet”', '% por debajo del cual un top 5 es oportunidad de title/meta.')}</div>
             <div class="field-row">${numInput('posRankMin', 'Posición mín. para escalar', 'Desde qué posición se marca un rank para subir.')}${numInput('posRankMax', 'Posición máx. para escalar', 'Hasta qué posición sigue siendo escalable.')}</div>
             <div class="field-row">${numInput('minImprCtr', 'Impr. mín. (CTR)', 'Impresiones mínimas para considerar oport. de snippet.')}${numInput('minImprRank', 'Impr. mín. (rank)', 'Impresiones mínimas para considerar oport. de rank.')}</div>

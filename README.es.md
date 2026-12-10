@@ -1,8 +1,8 @@
-# SEO Radar
+# Riff SEO
 
 [English](README.md) · [Español](README.es.md)
 
-Los datos de SEO viven repartidos entre exportaciones de Search Console, GA4 y SEMrush, y decidir por dónde empezar se lleva más tiempo que el análisis. SEO Radar es un banco de trabajo en el navegador que cruza esas exportaciones, puntúa oportunidades por impacto contra esfuerzo y devuelve un plan de acción concreto. Está pensado para dueños de sitios, equipos internos de marketing y agencias que necesitan prioridades claras sin mandar datos de clientes a un servidor. Cargás los CSV (o arrancás con los datos de ejemplo), y la app detecta queries que pierden posiciones, canibalización, quick wins y fallas on-page en pestañas de Datos, Análisis, Recomendaciones, Contenido y Reporte. El resultado es una herramienta estática, lista para GitHub Pages, hecha con JavaScript y HTML/CSS, que exporta un reporte ejecutivo en Markdown y mantiene los datos en tu máquina salvo que actives la IA opcional.
+Los datos de SEO viven repartidos entre exportaciones de Search Console, GA4 y SEMrush, y decidir por dónde empezar se lleva más tiempo que el análisis. Riff SEO es un banco de trabajo en el navegador que cruza esas exportaciones, puntúa oportunidades por impacto contra esfuerzo y devuelve un plan de acción concreto. Está pensado para dueños de sitios, equipos internos de marketing y agencias que necesitan prioridades claras sin mandar datos de clientes a un servidor. Cargás los CSV (o arrancás con los datos de ejemplo), y la app detecta queries que pierden posiciones, canibalización, quick wins y fallas on-page en pestañas de Datos, Análisis, Recomendaciones, Contenido y Reporte. El resultado es una herramienta estática, lista para GitHub Pages, hecha con JavaScript y HTML/CSS, que exporta un reporte ejecutivo en Markdown y mantiene los datos en tu máquina salvo que actives la IA opcional.
 
 ## Arranque rápido
 
@@ -11,7 +11,7 @@ Abrí `index.html` con doble clic. Todo está embebido, así que funciona hasta 
 Servidor local opcional:
 
 ```bash
-cd seo-radar
+cd riff-seo
 npx serve .
 # o: python3 -m http.server
 ```

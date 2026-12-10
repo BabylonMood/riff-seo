@@ -1,4 +1,4 @@
-﻿# SEO Radar
+﻿# Riff SEO
 
 Herramienta de trabajo SEO que conecta tus exportaciones de **Search Console,
 GA4 y SEMrush**, detecta oportunidades y te dice **quÃ© optimizar primero**.
@@ -12,22 +12,22 @@ rÃ¡pido, sin servidores y listo para GitHub Pages.
 
 ## Quickstart
 
-**La forma mÃ¡s rÃ¡pida (sin instalar nada):** abrÃ­ `seo-radar/index.html` con
+**La forma mÃ¡s rÃ¡pida (sin instalar nada):** abrÃ­ `riff-seo/index.html` con
 doble clic. Al estar todo embebido, funciona hasta desde `file://` â€” y al
 primero abrirlo carga automÃ¡ticamente los datos de ejemplo para que veas el
-radar andando.
+Riff SEO andando.
 
 Con servidor local (opcional, necesario si en algÃºn momento agregamos carga de
 archivos externos):
 ```bash
-cd seo-radar
+cd riff-seo
 npx serve .        # Node
 # o:  python3 -m http.server
 ```
 Y si querÃ©s que los ejemplos se carguen solos por URL:
 `http://localhost:8000/index.html?demo=1`
 
-PublicaciÃ³n gratis: GitHub Pages (Deploy from branch â†’ main â†’ `/seo-radar`).
+PublicaciÃ³n gratis: GitHub Pages (Deploy from branch â†’ main â†’ `/riff-seo`).
 
 ## QuÃ© te devuelve
 
